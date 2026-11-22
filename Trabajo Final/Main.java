@@ -17,7 +17,7 @@ public class Main {
         System.out.println("\n--- PRUEBA 3: alguien se atraviesa en la puerta ---");
         ascensor.getBotonDestino(4).presionar();
         ascensor.getPuerta().getSensor().simularObstaculo(true);
-        sistema.procesarSolicitudes(); // no se mueve
+        sistema.procesarSolicitudes(); 
         ascensor.getPuerta().getSensor().simularObstaculo(false);
         sistema.procesarSolicitudes(); 
 
