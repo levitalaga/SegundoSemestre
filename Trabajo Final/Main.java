@@ -12,14 +12,14 @@ public class Main {
         System.out.println("\n--- PRUEBA 2: va subiendo; piden el piso 5 y llaman desde el 2 ---");
         ascensor.getBotonDestino(5).presionar();
         sistema.getPiso(2).getBotonBajar().presionar();
-        sistema.procesarSolicitudes(); // primero va al 5 y DESPUÉS baja al 2
+        sistema.procesarSolicitudes(); 
 
         System.out.println("\n--- PRUEBA 3: alguien se atraviesa en la puerta ---");
         ascensor.getBotonDestino(4).presionar();
         ascensor.getPuerta().getSensor().simularObstaculo(true);
         sistema.procesarSolicitudes(); // no se mueve
         ascensor.getPuerta().getSensor().simularObstaculo(false);
-        sistema.procesarSolicitudes(); // ahora sí
+        sistema.procesarSolicitudes(); 
 
         System.out.println("\n--- PRUEBA 4: botón de mantener puertas abiertas ---");
         ascensor.getBotonMantener().presionar();
